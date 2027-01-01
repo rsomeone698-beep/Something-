@@ -4,14 +4,14 @@
 		"unitType": "Melee",
 		"uniqueTo": "The Vlachs",
 		"replaces": "Spearman",
-		"movement": 3,
-		"strength": 50,
+		"movement": 2,
+		"strength": 18,
 		
 		"range": 3,
-		"cost": 75,
+		"cost": 55,
 		"requiredTech": "Bronze Working",
 		
-		"promotions": ["Logistics","Accuracy I"],
+		"promotions": ["Accuracy II"],
 		"attackSound": "phasers"
 	}
 ]
