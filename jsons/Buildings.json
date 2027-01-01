@@ -1,30 +1,11 @@
-[
-	{
-		"name": "Impalement ground",
-		"replaces": "Library",
-		"uniqueTo": "The Vlachs",
-		"cost": 75,
-		"happiness": -3,
-		"uniques": [
-  "[+6 Science] <after discovering [currency]>",
-  "[+6 Science] <after discovering [gun powder]>"
-		]
-		"science": 6,
-		"maintenance": 3,
-		"isBuilding": true,
-		"requiredBuildingInAllCities": "false",
-		"requiredTech": "Writing"
-	},
-	{
-		"name": "Sacred farm",
-		"replaces": "Granary",
-		"uniqueTo": "The Vlachs",
-		"cost": 65,
-		"hurryCostModifier": 0,
-		"food": 4,
-		"production": 1,
-		"requiredTech": "Pottery",
-		"maintenance": 3
-		
-	}
-]
+{
+	"name": "Walls of Babylon",
+	"replaces": "Walls",
+	"cost": 65,
+	"uniqueTo": "Babylon",
+	"cityStrength": 6,
+	"cityHealth": 100,
+	"hurryCostModifier": 25,
+	"requiredTech": "Masonry",
+	"uniques": ["Destroyed when the city is captured"]
+}
