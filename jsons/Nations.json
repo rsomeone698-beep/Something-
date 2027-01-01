@@ -1,41 +1,29 @@
 [
-	{
-		"name": "The Vlachs",
-		"leaderName": "Vlad Țepeș",
-		"adjective": [""],
-		"startBias": ["Snow"],
-		"preferredVictoryType": "Scientific",
-		
-		"startIntroPart1": "Be ready to be impaled",
-		"startIntroPart2": "Vlad Țepeș, the leader of wallachia, the Leader of the Vlachs, he tried his best to retain his nation independence, everything for this nation but it crushed under the pressure. Will your Country last longer? Will your country shine through the ages of history?",
-		
-		"declaringWar": "You are copying the Turks huh?! Prepare to be assimilated!",
-		"attacked": "You want to get your villages on fire?? Very funny!",
-		"defeated": "How is it possible that those Mamluks hurt us?",
-		"introduction": "Welcome, I'm always ready",
-		
-		"neutralHello":Vlach "How are you doing?",
-		//"neutralLetsHearIt": ["Go on.","What do you say?","You may begin."],
-		//"neutralNo": ["We absolutely refuse.","No!","I refuse."],
-		//"neutralYes": ["Very good.","Of course, yes.","That is very good."],
-
-		"hateHello": "What do you want now?",
-		//"hateLetsHearIt": ["Speak!","What do you say?","Go on."],
-		//"hateNo": ["That is not possible!","We are not agreeing to that!","I beg your pardon?"],
-		//"hateYes": ["That is fine.","That is good enough.","Very well..."],
-		
-		//"afterPeace": "Very well, all that fighting was getting boring anyway.",
-		"tradeRequest": "We bestow you the honor of this trade offer.",
-		"denounced": "The accusations of primitive lifeforms are beneath us.",
-		"declaringfriendship": "Let us become like friends!",
-
-		"outerColor": [255,255,210],
-		"innerColor": [128,0,0],
-			"uniqueName": "Ingenuity",
-		"uniques": ["Free [Great Scientist] appears <upon discovering [Writing] technology>", "[Great Scientist] is earned [50]% faster"],,
-		"cities": ["Târgoviște","București","Focșani","Craiova","Brăila","Buzău","Q'Vrelzieks","Q'Vronens","Q'Aerlae",
-			"Q'Phulnoith","Q'Creved","Q'Xirqen","Q'Gax","Q'Threqals","Q'Bhilmuk","Q'Mazea","Q'Zomirs","Q'Drorkrex","Q'Honkrath",
-			"Q'Zulgra","Q'Vahars","Q'Crindith","Q'Raavraes","Q'Bhoknais","Qho'Qru","Q'Dateatz","Q'Elnad","Q'Izien","Qol'Ell",
-			"Q'Dhihien","Q'Naquiel","Q'Ugneon","Q'Straquks","Q'Nulptr","Q'Ohfahl"]
-	}
+  {
+    "name": "The Vlachs",
+    "leaderName": "Vlad Țepeș",
+    "adjective": ["Vlach"],
+    "startBias": ["Forest"],
+    "preferredVictoryType": "Scientific",
+    "startIntroPart1": "Be ready to be impaled.",
+    "startIntroPart2": "Vlad Țepeș, voivode of Wallachia and leader of the Vlachs, fought to keep his nation's independence under crushing pressure. Will your country last longer and shine through history?",
+    "declaringWar": "You are copying the Turks, huh? Prepare to be assimilated!",
+    "attacked": "You want to set your villages on fire? Very funny!",
+    "defeated": "How is it possible that the Ottomans broke us?",
+    "introduction": "Welcome. I'm always ready.",
+    "neutralHello": "Vlach, how are you doing?",
+    "hateHello": "What do you want now?",
+    "tradeRequest": "We bestow you the honor of this trade offer.",
+    "denounced": "The accusations of primitive lifeforms are beneath us.",
+    "declaringfriendship": "Let us become friends!",
+    "outerColor": [255, 255, 210],
+    "innerColor": [128, 0, 0],
+    "uniqueName": "Ingenuity",
+    "uniques": [
+      "Free [Great Scientist] appears <upon discovering [Writing] technology>",
+      "[Great Scientist] is earned [50]% faster"
+    ],
+    "cities": ["Târgoviște","Curtea de Argeș","București","Craiova","Brăila","Focșani"]
+    ]
+  }
 ]
