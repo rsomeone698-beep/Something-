@@ -4,9 +4,9 @@
 		"replaces": "Monument",
 		"uniqueTo": "The Vlachs",
 		"cost": 100,
-		"happiness": -1,
-		"culture": 5,
-		"science": 7,
+		"happiness": -3,
+		"culture": 9,
+		"science": 10,
 		"maintenance": 5,
 		"isBuilding": true,
 		"requiredBuildingInAllCities": "false",
@@ -21,6 +21,6 @@
 		"food": 4,
 		"uniques": ["40% of food is carried over after a new citizen is born"],
 		"requiredTech": "Pottery",
-		"maintenance": 1
+		"maintenance": 2
 	}
 ]
