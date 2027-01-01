@@ -29,8 +29,8 @@
 		"denounced": "The accusations of primitive lifeforms are beneath us.",
 		"declaringfriendship": "Let us become like friends!",
 
-		"outerColor": [0,0,200],
-		"innerColor": [200,0,200],
+		"outerColor": [130,0,0],
+		"innerColor": [255,255,240],
 		"unique": "MANIFEST_DESTINY",
 		"cities": ["Târgoviște","București","Focșani","Craiova","Brăila","Buzău","Q'Vrelzieks","Q'Vronens","Q'Aerlae",
 			"Q'Phulnoith","Q'Creved","Q'Xirqen","Q'Gax","Q'Threqals","Q'Bhilmuk","Q'Mazea","Q'Zomirs","Q'Drorkrex","Q'Honkrath",
