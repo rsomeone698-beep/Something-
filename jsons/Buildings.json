@@ -1,13 +1,13 @@
-{
-	"name": "Walls of Târgoviște",
-	"replaces": "Walls",
-	"cost": 65,
-	"uniqueTo": "The Vlachs",
-	"cityStrength": 6,
-	"cityHealth": 100,
-	"hurryCostModifier": 25,
-	"requiredTech": "Masonry",
-	"uniques": ["Destroyed when the city is captured"]
-}
-
-}
+[
+    {
+        "name": "Walls of Târgoviște",
+        "replaces": "Walls",
+        "cost": 65,
+        "uniqueTo": "The Vlachs",
+        "cityStrength": 6,
+        "cityHealth": 100,
+        "hurryCostModifier": 25,
+        "requiredTech": "Masonry",
+        "uniques": ["Destroyed when the city is captured"]
+    }
+]
