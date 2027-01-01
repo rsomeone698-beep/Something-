@@ -6,8 +6,8 @@
 		"cost": 100,
 		"happiness": 0,
 		"culture": 5,
-		"science": 0,
-		"maintenance": 1,
+		"science": 7,
+		"maintenance": 7,
 		"isBuilding": true,
 		"requiredBuildingInAllCities": "false",
 		
