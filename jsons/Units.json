@@ -8,7 +8,7 @@
 		"strength": 18,
 		
 		"range": 3,
-		"cost": 55,
+		"cost": 65,
 		"requiredTech": "Bronze Working",
 		
 		"promotions": ["Accuracy II"],
