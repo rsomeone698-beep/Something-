@@ -30,4 +30,4 @@
         "science": 7,                
         "requiredTech": "Writing",
         "isBuilding": true,
-        "Maintenance": 5,
+        "maintenance": 5,
