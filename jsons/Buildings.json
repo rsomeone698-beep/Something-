@@ -7,7 +7,7 @@
 		"happiness": 0,
 		"culture": 5,
 		"science": 7,
-		"maintenance": 12,
+		"maintenance": 7,
 		"isBuilding": true,
 		"requiredBuildingInAllCities": "false",
 		
