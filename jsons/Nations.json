@@ -2,7 +2,7 @@
 	{
 		"name": "The Vlachs",
 		"leaderName": "Vlad Țepeș",
-		"adjective": ["Vlach"],
+		"adjective": [""],
 		"startBias": ["Snow"],
 		"preferredVictoryType": "Scientific",
 		
@@ -14,7 +14,7 @@
 		"defeated": "How is it possible that those Mamluks hurt us?",
 		"introduction": "Welcome, I'm always ready",
 		
-		"neutralHello": "How are you doing?",
+		"neutralHello":Vlach "How are you doing?",
 		//"neutralLetsHearIt": ["Go on.","What do you say?","You may begin."],
 		//"neutralNo": ["We absolutely refuse.","No!","I refuse."],
 		//"neutralYes": ["Very good.","Of course, yes.","That is very good."],
