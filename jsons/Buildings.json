@@ -1,16 +1,16 @@
 [
 	{
 		"name": "Impalement ground",
-		"replaces": "Monument",
+		"replaces": "Library",
 		"uniqueTo": "The Vlachs",
 		"cost": 50,
 		"happiness": -2,
 		"culture": 0,
-		"science": 7,
+		"science": 8,
 		"maintenance": 3,
 		"isBuilding": true,
 		"requiredBuildingInAllCities": "false",
-		
+		"requiredTech": "Writing"
 	},
 	{
 		"name": "Sacred farm",
