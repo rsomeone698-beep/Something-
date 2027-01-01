@@ -5,7 +5,7 @@
 		"uniqueTo": "The Vlachs",
 		"replaces": "Spearman",
 		"movement": 2,
-		"strength": 18,
+		"strength": 15,
 		
 		"range": 3,
 		"cost": 65,
