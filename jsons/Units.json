@@ -11,7 +11,7 @@
 		"cost": 65,
 		"requiredTech": "Bronze Working",
 		
-		"promotions": ["Accuracy II"],
+		
 		"attackSound": "phasers"
 	}
 ]
