@@ -10,7 +10,7 @@
 		"range": 2,
 		"cost": 500,
 		"requiredTech": "Bronze Working",
-		"requiredResource": "false",
+		
 		"promotions": ["Logistics","Accuracy I"],
 		"attackSound": "phasers"
 	}
