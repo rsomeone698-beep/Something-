@@ -16,7 +16,7 @@
 		"name": "Sacred farm",
 		"replaces": "Granary",
 		"uniqueTo": "The Vlachs",
-		"cost": 70,
+		"cost": 50,
 		"hurryCostModifier": 0,
 		"food": 4,
 		"production": 1,
