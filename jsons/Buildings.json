@@ -10,7 +10,7 @@
 		"maintenance": 1,
 		"isBuilding": true,
 		"requiredBuildingInAllCities": "false",
-		"requiredTech": "false"
+		
 	},
 	{
 		"name": "Our lord",
