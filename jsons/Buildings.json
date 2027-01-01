@@ -6,7 +6,7 @@
 		"cost": 100,
 		"happiness": 0,
 		"culture": 5,
-		"science": 0,
+		"science": ,
 		"maintenance": 1,
 		"isBuilding": true,
 		"requiredBuildingInAllCities": "false",
@@ -18,8 +18,16 @@
 		"uniqueTo": "The Vlachs",
 		"cost": 50,
 		"hurryCostModifier": 0,
-		"food":4,
+		"food": 4,
 		"uniques": ["40% of food is carried over after a new citizen is born"],
 		"requiredTech": "Pottery"
 	}
 ]
+        "name": "The holy charpathians",
+        "replaces": "Library",
+        "uniqueTo": "The Vlachs",
+        "cost":185,
+        "science": 7,                
+        "requiredTech: "Writing",
+        "isBuilding": true,
+        "Maintenance": 5,
