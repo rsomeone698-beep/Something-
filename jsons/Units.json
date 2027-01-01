@@ -1,14 +1,14 @@
 [
 	{
 		"name": "Impaler",
-		"unitType": "Ranged",
+		"unitType": "Melee",
 		"uniqueTo": "The Vlachs",
 		"replaces": "Spearman",
 		"movement": 3,
-		"strength": 105,
-		"rangedStrength": 36,
-		"range": 2,
-		"cost": 100,
+		"strength": 50,
+		
+		"range": 3,
+		"cost": 75,
 		"requiredTech": "Bronze Working",
 		
 		"promotions": ["Logistics","Accuracy I"],
