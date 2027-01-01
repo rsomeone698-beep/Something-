@@ -3,7 +3,7 @@
 		"name": "Impalement ground",
 		"replaces": "Monument",
 		"uniqueTo": "The Vlachs",
-		"cost": 25,
+		"cost": 100,
 		"happiness": 0,
 		"culture": 5,
 		"science": 0,
@@ -18,7 +18,7 @@
 		"uniqueTo": "The Vlachs",
 		"cost": 50,
 		"hurryCostModifier": 0,
-		"food":3,
+		"food":4,
 		"uniques": ["40% of food is carried over after a new citizen is born"],
 		"requiredTech": "Pottery"
 	}
