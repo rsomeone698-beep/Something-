@@ -1,6 +1,6 @@
 [
 	{
-		"name": "Impalement ground",
+		"name": "Countel Dracula's castle",
 		"replaces": "Library",
 		"uniqueTo": "The Vlachs",
 		"cost": 50,
@@ -22,5 +22,6 @@
 		"production": 1,
 		"requiredTech": "Pottery",
 		"maintenance": 3
+		
 	}
 ]
