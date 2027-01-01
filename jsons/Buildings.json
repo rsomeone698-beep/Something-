@@ -21,6 +21,6 @@
 		"food": 4,
 		"uniques": ["40% of food is carried over after a new citizen is born"],
 		"requiredTech": "Pottery",
-		"maintenance": 2
+		"maintenance": 1
 	}
 ]
