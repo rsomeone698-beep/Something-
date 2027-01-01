@@ -28,6 +28,6 @@
         "uniqueTo": "The Vlachs",
         "cost":185,
         "science": 7,                
-        "requiredTech: "Writing",
+        "requiredTech": "Writing",
         "isBuilding": true,
         "Maintenance": 5,
