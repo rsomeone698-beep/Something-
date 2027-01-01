@@ -3,24 +3,24 @@
 		"name": "Impalement ground",
 		"replaces": "Monument",
 		"uniqueTo": "The Vlachs",
-		"cost": 100,
+		"cost": 40,
 		"happiness": -3,
-		"culture": 9,
+		"culture": 0,
 		"science": 10,
-		"maintenance": 5,
+		"maintenance": 2,
 		"isBuilding": true,
 		"requiredBuildingInAllCities": "false",
 		
 	},
 	{
-		"name": "Sacred Farm",
+		"name": "Sacred farm",
 		"replaces": "Granary",
 		"uniqueTo": "The Vlachs",
-		"cost": 60,
+		"cost": 70,
 		"hurryCostModifier": 0,
 		"food": 4,
-		"uniques": ["40% of food is carried over after a new citizen is born"],
+		"production": 1,
 		"requiredTech": "Pottery",
-		"maintenance": 1
+		"maintenance": 3
 	}
 ]
