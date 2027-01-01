@@ -3,13 +3,13 @@
 		"name": "Impalement ground",
 		"replaces": "Library",
 		"uniqueTo": "The Vlachs",
-		"cost": 70,
-		"happiness": -2,
+		"cost": 75,
+		"happiness": -3,
 		"uniques": [
-  "[+3 Science] <after discovering [currency]>",
-  "[+4 Science] <after discovering [gun powder]>"
+  "[+6 Science] <after discovering [currency]>",
+  "[+10 Science] <after discovering [gun powder]>"
 		]
-		"science": 5,
+		"science": 6,
 		"maintenance": 3,
 		"isBuilding": true,
 		"requiredBuildingInAllCities": "false",
