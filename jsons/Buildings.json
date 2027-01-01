@@ -13,12 +13,12 @@
 		
 	},
 	{
-		"name": "Our lord",
+		"name": "Sacred Farm",
 		"replaces": "Granary",
 		"uniqueTo": "The Vlachs",
 		"cost": 50,
 		"hurryCostModifier": 0,
-		"happiness": 0,
+		"food":3,
 		"uniques": ["40% of food is carried over after a new citizen is born"],
 		"requiredTech": "Pottery"
 	}
