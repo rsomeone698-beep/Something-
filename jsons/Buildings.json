@@ -26,7 +26,7 @@
         "name": "The holy charpathians",
         "replaces": "Library",
         "uniqueTo": "The Vlachs",
-        "cost":185,
+        "cost": 185,
         "science": 7,                
         "requiredTech": "Writing",
         "isBuilding": true,
