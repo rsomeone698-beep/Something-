@@ -16,7 +16,7 @@
 		"name": "Sacred Farm",
 		"replaces": "Granary",
 		"uniqueTo": "The Vlachs",
-		"cost": 150,
+		"cost": 90,
 		"hurryCostModifier": 0,
 		"food": 4,
 		"uniques": ["40% of food is carried over after a new citizen is born"],
