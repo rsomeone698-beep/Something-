@@ -3,7 +3,7 @@
 		"name": "Impalement ground",
 		"replaces": "Monument",
 		"uniqueTo": "The Vlachs",
-		"cost": 40,
+		"cost": 50,
 		"happiness": -3,
 		"culture": 0,
 		"science": 10,
