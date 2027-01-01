@@ -5,8 +5,11 @@
 		"uniqueTo": "The Vlachs",
 		"cost": 70,
 		"happiness": -2,
-		"culture": 0,
-		"science": 6,
+		"uniques": [
+  "[+3 Science] <after discovering [currency]>",
+  "[+4 Science] <after discovering [gun powder]>"
+		]
+		"science": 5,
 		"maintenance": 3,
 		"isBuilding": true,
 		"requiredBuildingInAllCities": "false",
