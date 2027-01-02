@@ -5,9 +5,9 @@
 		"uniqueTo": "The Vlachs",
 		"replaces": "Spearman",
 		"movement": 2,
-		"strength": 15,
+		"strength": 16,
 		
-		"range": 3,
+		"range": 2,
 		"cost": 65,
 		"requiredTech": "Bronze Working",
 		
